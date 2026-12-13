@@ -1,0 +1,6 @@
+{
+  "name": "David IA",
+  "description": "David IA, tu asistente virtual multimodal con chat en streaming, análisis visual de imágenes y estudio de herramientas creativas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
