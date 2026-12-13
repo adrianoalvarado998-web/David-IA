@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">David IA</string>
+    <string name="tab_chat">Asistente</string>
+    <string name="tab_studio">Estudio IA</string>
+    <string name="tab_history">Historial</string>
+
+    <string name="chat_new_session">Nueva charla</string>
+    <string name="chat_input_placeholder">Pregúntale algo a David IA…</string>
+    <string name="chat_attach_image">Adjuntar imagen</string>
+    <string name="chat_remove_image">Quitar imagen adjunta</string>
+    <string name="chat_send_message">Enviar mensaje</string>
+    <string name="chat_copy_response">Copiar respuesta</string>
+    <string name="chat_copied_toast">Respuesta copiada al portapapeles</string>
+    <string name="chat_thinking">Pensando…</string>
+    <string name="chat_welcome_title">Hola, soy David IA</string>
+    <string name="chat_welcome_subtitle">Tu asistente virtual inteligente para razonar, crear, analizar imágenes y resolver ideas al instante.</string>
+
+    <string name="studio_header_title">Estudio de Herramientas IA</string>
+    <string name="studio_header_subtitle">Flujos especializados con respuestas estructuradas en tiempo real</string>
+
+    <string name="history_title">Conversaciones</string>
+    <string name="history_empty_title">Aún no hay conversaciones guardadas</string>
+    <string name="history_empty_subtitle">Inicia un chat en la pestaña Asistente y aparecerá aquí automáticamente.</string>
+    <string name="history_delete_chat">Eliminar conversación</string>
+
+    <string name="settings_title">Preferencias</string>
+    <string name="settings_theme_label">Apariencia</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_detail_label">Nivel de detalle por defecto</string>
+    <string name="settings_detail_concise">Directo</string>
+    <string name="settings_detail_balanced">Equilibrado</string>
+    <string name="settings_detail_deep">Detallado</string>
+</resources>
